@@ -3,11 +3,11 @@ setlocal EnableExtensions
 title Aeneid Setup
 
 rem Set these after creating the public GitHub repository.
-set "GITHUB_OWNER=lebortsnodnyl-oss"
-set "GITHUB_REPO=The-Aeneid"
+set "GITHUB_OWNER=OWNER"
+set "GITHUB_REPO=REPOSITORY"
 set "GITHUB_BRANCH=main"
-set "REPO_BASE=https://raw.githubusercontent.com/%GITHUB_OWNER%/%GITHUB_REPO%/%GITHUB_BRANCH%"
-set "SOURCES_API=https://api.github.com/repos/%GITHUB_OWNER%/%GITHUB_REPO%/contents/sources?ref=%GITHUB_BRANCH%"
+set "REPO_BASE=https://raw.githubusercontent.com/%GITHUB_OWNER%/%GITHUB_REPO%/%GITHUB_BRANCH%/Aeneid"
+set "SOURCES_API=https://api.github.com/repos/%GITHUB_OWNER%/%GITHUB_REPO%/contents/Aeneid/sources?ref=%GITHUB_BRANCH%"
 set "INSTALL_DIR=%LOCALAPPDATA%\Aeneid"
 set "STARTUP_DIR=%APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup"
 set "AENEID_REPO_BASE=%REPO_BASE%"

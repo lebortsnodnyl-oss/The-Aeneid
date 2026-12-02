@@ -7,7 +7,7 @@ Aeneid is a Windows self-discipline video player. The single `setup.bat` downloa
 Keep this folder structure in the repository:
 
 ```text
-The-Aeneid/
+Aeneid/
 ├── setup.bat
 ├── resume.bat
 ├── aeneid.ps1
@@ -21,11 +21,11 @@ Put exactly one supported video in `sources/`. It can have any filename; support
 ## Set up the GitHub repo
 
 1. Create a **public** GitHub repository. The setup script uses GitHub's unauthenticated contents API, so a private repository would need a different authentication approach.
-2. The files are stored directly at the repository root. Keep exactly one supported video in the root `sources/` folder.
-3. The installer is configured for `lebortsnodnyl-oss/The-Aeneid` on the `main` branch.
-4. Users download `setup.bat` from this repo and run it on Windows 10/11 with Microsoft Edge installed.
+2. Upload the contents of this `Aeneid/` folder to an `Aeneid/` directory at the repository root, including the one video under `Aeneid/sources/`.
+3. Edit the first settings in `setup.bat`: set `GITHUB_OWNER`, `GITHUB_REPO`, and `GITHUB_BRANCH` to your account or organization, repository, and branch.
+4. Save and upload the edited `setup.bat`. Users download that one file from GitHub and run it on Windows 10/11 with Microsoft Edge installed.
 
-The script downloads `resume.bat`, `aeneid.ps1`, and `savedata.json` from the configured raw GitHub folder. It asks the GitHub API for the contents of `sources/`, requires exactly one supported video, and downloads that file using its existing name. The current project's video is an H.264/AAC MP4 named `videoplayback.mp4`; renaming or replacing it in the repo is supported.
+The script downloads `resume.bat`, `aeneid.ps1`, and `savedata.json` from the configured raw GitHub folder. It asks the GitHub API for the contents of `Aeneid/sources/`, requires exactly one supported video, and downloads that file using its existing name. The current project's video is an H.264/AAC MP4 named `videoplayback.mp4`; renaming or replacing it in the repo is supported.
 
 ## Playback and cleanup
 
